@@ -1,0 +1,73 @@
+# hosts that may want to be allowlisted for better xbox functionality
+# if like me, you want to reduce telemetry but want core functionality, give this a go
+
+# best is to monitor blocking logs and respond directly when things break
+# but i can't be bothered, and also i like logging turned off
+# so try the below, tweak if something is still blocked
+# would appreciate you letting me know if that's the case!
+
+
+# a longer, more snooping-permissive list is available at:
+# https://gist.githubusercontent.com/shanselman/9f5aba4abc8c3263f1e158edbeff5447/raw/ef68059a2dd1de901ff6dfbaecd11125517693a7/allowlistforpihole.txt
+# but seeing as it opens with a twitter URL, i'm gonna say it's probably too permissive
+
+
+# https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/share/microsoft.txt
+# i love hagezi, so this comes top
+# the list has a lot of microsoft stuff, this is an xbox subset
+v10.events.data.microsoft.com
+v20.events.data.microsoft.com
+# CNAME
+win-global-asimov-leafs-events-data.trafficmanager.net
+
+# these are apparently used for gamepass images/GPU perks
+arc.msn.com
+# CNAME
+arc.trafficmanager.net
+
+# https://discourse.pi-hole.net/t/commonly-whitelisted-domains/212
+# this was originally posted in 2016/10, last updated 2025/08/31
+# includes 2 from hagezi's list above, left out here
+clientconfig.passport.net
+client-s.gateway.messenger.live.com
+# 'full functionality':
+xbox.ipv6.microsoft.com
+device.auth.xboxlive.com
+www.msftncsi.com
+title.mgt.xboxlive.com
+xsts.auth.xboxlive.com
+title.auth.xboxlive.com
+ctldl.windowsupdate.com
+attestation.xboxlive.com
+xboxexperiencesprod.experimentation.xboxlive.com
+xflight.xboxlive.com
+cert.mgt.xboxlive.com
+xkms.xboxlive.com
+def-vef.xboxlive.com
+notify.xboxlive.com
+help.ui.xboxlive.com
+licensing.xboxlive.com
+eds.xboxlive.com
+www.xboxlive.com
+v10.vortex-win.data.microsoft.com
+settings-win.data.microsoft.com
+
+# 2018 reply thread to the above
+# also see this reddit post. old, but insistent
+# https://www.reddit.com/r/xboxone/comments/5l7bm1/tech_piholeother_dns_users_additional_whitelist/
+v20.vortex-win.data.microsoft. 
+
+# https://www.reddit.com/r/pihole/comments/gwfpwe/xbox_users_may_want_to_whitelist_this/
+# reddit post from 2019. note the 'insider' reply:
+# 'I'm on the Xbox team, and a PiHole user - can confirm'
+# sure, whatever, good enough for me
+assets1.xboxlive.com
+
+# https://www.reddit.com/r/pihole/comments/9wtgx3/xbox_achievements_still_blocked/
+# achievements still unlock but don't *pop* without this
+# no idea what that means. but i like popping
+mobile.pipe.aria.microsoft.com
+
+# minecraft-specific
+fp.msedge.net
+minecraftprod.rtep.msgamestudios.com
